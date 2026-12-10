@@ -1,0 +1,29 @@
+groups,words,name_full,n,centrality,density,rcentrality,rdensity,name,freq
+1,"chenopodium quinoa 8.6
+germplasm 7.9
+genetic diversity 4.5
+genetic variability 4.1
+plant breeding 3.7
+population structure 1.7
+andes 1.6
+crop 1.5
+cultivar 1.5
+protein 1.3","chenopodium quinoa
+germplasm
+genetic diversity",30,1.3215848429268342,33.567131704387506,4,4,chenopodium quinoa,375
+2,"amaranthus caudatus 12.8
+amaranthus 11.6","amaranthus caudatus
+amaranthus",2,0.30744490358126725,14.090909090909093,1,1,amaranthus caudatus,21
+3,"morphology 14.7
+yield 8.9","morphology
+yield",2,0.3265873015873016,15,2,2,morphology,16
+4,"genetic marker 6.3
+genetics 4.6
+seed 4.1
+microsatellites 4
+genotype 3.7
+molecular marker 2.7
+phylogeny 2.6
+single nucleotide polymorphism 2.5","genetic marker
+genetics
+seed",8,1.2729023121339138,22.66173641173641,3,3,genetic marker,74

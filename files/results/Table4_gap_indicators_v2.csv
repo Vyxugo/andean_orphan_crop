@@ -1,0 +1,12 @@
+Species,Latin,Records (n),Accessions (n),Organizations (n),Records (%),Accessions (%),Difference (pp),Accessions per record,log2 ratio,95% CI,Residual (log-log),Genomic (% acc.),Biochemical (% acc.),Field-only (% acc.),Category,Peruvian CA records (n)
+Quinoa,Chenopodium quinoa,81,4194,6,52.9,28.5,-24.4,52,-0.85,-1.05 to -0.62,-0.15,10,20.3,33.5,Publications exceed holdings,6
+Kiwicha,Amaranthus caudatus,22,2003,4,14.4,13.6,-0.7,91,-0.06,-0.54 to 0.58,-0.03,0,0,0,Proportional (95% CI includes 0),0
+Tarwi,Lupinus mutabilis,13,3344,5,8.5,22.8,14.3,257,1.42,0.81 to 2.27,0.37,0,13.5,0.1,Holdings exceed publications,3
+Oca,Oxalis tuberosa,7,2152,5,4.6,14.6,10.1,307,1.63,0.89 to 2.73,0.37,0.5,40.9,14.9,Holdings exceed publications,1
+Olluco,Ullucus tuberosus,5,998,5,3.3,6.8,3.5,200,0.97,0.04 to 2.84,0.14,54.9,1,24.8,Holdings exceed publications,1
+Cañihua,Chenopodium pallidicaule,4,613,3,2.6,4.2,1.6,153,0.56,-0.36 to 2.14,-0.01,0,57.1,41.3,Proportional (95% CI includes 0),2
+Mashua,Tropaeolum tuberosum,4,610,5,2.6,4.2,1.5,152,0.55,-0.37 to 2.13,-0.01,35.4,1.6,26.2,Proportional (95% CI includes 0),0
+Yacón,Smallanthus sonchifolius,4,318,4,2.6,2.2,-0.5,80,-0.39,-1.31 to 1.20,-0.29,18.2,18.2,14.5,Proportional (95% CI includes 0),2
+Arracacha,Arracacia xanthorrhiza,5,284,3,3.3,1.9,-1.3,57,-0.84,-1.78 to 1.03,-0.41,0,14.8,85.2,Proportional (95% CI includes 0),1
+Maca,Lepidium meyenii,0,178,2,0,1.2,1.2,NA,1.94,1.94 to 1.94,0.02,0,0,0,Holdings without retrieved records,0
+Chia,Salvia hispanica,8,0,0,5.2,0,-5.2,0,-10.62,-11.39 to -9.34,NA,NA,NA,NA,No reported holdings,0
